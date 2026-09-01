@@ -8,7 +8,7 @@ typedef struct {
 
 int askUser();
 //Process* is pointing to the location of first element in the array that's why we did not use Process* []
-void getInput(Process*,int); 
+void getInput(Process*,int);
 void sortProcess(Process*,int);
 void calcValues(Process*,int);
 void printValues(Process*,int);
